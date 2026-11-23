@@ -1,21 +1,25 @@
 # iFitCoach
 
-iFitCoach is a Senior Project 2 concept for an interactive fitness coach. The planned application uses a camera to analyze exercise movements, count repetitions where applicable, and give immediate form cues. It is intended to help a trainer's clients practice between coached sessions.
+iFitCoach is an interactive fitness coach app for clients who exercise between coached sessions. A trainer assigns a workout, the client completes it with live camera feedback or manual logging, and the trainer reviews the session before adjusting the next assignment.
 
-## Planned scope
+## Features
 
-- Support three trainer-selected exercises with real-time movement feedback.
-- Show exercise progress during a session, including repetition counts where relevant.
-- Provide a session summary that a client can review with their trainer.
-- Validate exercise rules and feedback wording with a qualified fitness trainer.
-- Evaluate movement detection and feedback using a documented test protocol.
+Area | Planned functionality |
+| --- | --- |
+| Accounts and assignments | Clients link to their trainer through an invite. Trainers prescribe exercises, sets, reps or hold durations, rest times, and a technique focus. |
+| Guided workouts | The app shows where to position the iPhone, checks whether the relevant joints are visible, and gives a countdown before starting. Clients can log sets manually for every exercise in the catalog. |
+| Live coaching | Supported exercises show a pose overlay, count reps or time holds, and provide on-screen and spoken technique cues. Counting and timing pause when the required landmarks are lost. |
+| Offline sessions | Clients can open cached assignments, complete workouts, and keep their results on the iPhone while offline. Pending results sync when the app is open and connected. Retrying an upload keeps one server record per session. |
+| History and trainer review | Clients can reopen past workouts. Trainers can compare assigned and completed work, distinguish manually entered and automatically counted results, review recurring cues, and leave notes for the next workout. |
 
-The exact exercises, feedback rules, and evaluation measures should follow the approved proposal and trainer requirements. Camera-based feedback is an aid to practice and is not a medical assessment.
+## Exercise catalog
 
-## Project status
+All catalog entries are planned for workout assignment and manual logging. The initial live-coaching candidates are **bodyweight squat, reverse lunge, push-up, and front plank**, subject to trainer and advisor approval.
 
-This repository does not yet contain an application or setup instructions. The first implementation milestone is a working single-exercise prototype with camera input, movement detection, and a visible feedback loop. Architecture and installation steps will be documented here as the implementation is added.
+| Category | Exercises |
+| --- | --- |
+| Lower body | Bodyweight, goblet, and barbell squats. Forward and reverse lunges, split squats. Deadlifts and Romanian deadlifts. Glute bridges and hip thrusts. Calf raises. |
+| Upper body | Push-ups. Overhead or shoulder press. Bicep and hammer curls. Tricep extensions and dips. Bent-over rows and lat pulldowns. Lateral and front raises. |
+| Core, cardio, and mobility | Front and side planks. Sit-ups and crunches. Jumping jacks. |
 
-## Privacy
-
-Camera footage and personal data should only be recorded or shared with the participant's permission. The intended data handling approach will be documented before collecting evaluation data.
+Each live mode will define a supported camera view, required landmarks, rep or hold rules, and trainer-reviewed cues. Extra automatic counting and assignment reminders are stretch goals after the core workflow passes pilot testing.
