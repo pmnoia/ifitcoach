@@ -1,25 +1,56 @@
-# iFitCoach
+# Welcome to your Expo app 👋
 
-iFitCoach is an interactive fitness coach app for clients who exercise between coached sessions. A trainer assigns a workout, the client completes it with live camera feedback or manual logging, and the trainer reviews the session before adjusting the next assignment.
+This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
 
-## Features
+## Get started
 
-Area | Planned functionality |
-| --- | --- |
-| Accounts and assignments | Clients link to their trainer through an invite. Trainers prescribe exercises, sets, reps or hold durations, rest times, and a technique focus. |
-| Guided workouts | The app shows where to position the iPhone, checks whether the relevant joints are visible, and gives a countdown before starting. Clients can log sets manually for every exercise in the catalog. |
-| Live coaching | Supported exercises show a pose overlay, count reps or time holds, and provide on-screen and spoken technique cues. Counting and timing pause when the required landmarks are lost. |
-| Offline sessions | Clients can open cached assignments, complete workouts, and keep their results on the iPhone while offline. Pending results sync when the app is open and connected. Retrying an upload keeps one server record per session. |
-| History and trainer review | Clients can reopen past workouts. Trainers can compare assigned and completed work, distinguish manually entered and automatically counted results, review recurring cues, and leave notes for the next workout. |
+1. Install dependencies
 
-## Exercise catalog
+   ```bash
+   npm install
+   ```
 
-All catalog entries are planned for workout assignment and manual logging. The initial live-coaching candidates are **bodyweight squat, reverse lunge, push-up, and front plank**, subject to trainer and advisor approval.
+2. Start the app
 
-| Category | Exercises |
-| --- | --- |
-| Lower body | Bodyweight, goblet, and barbell squats. Forward and reverse lunges, split squats. Deadlifts and Romanian deadlifts. Glute bridges and hip thrusts. Calf raises. |
-| Upper body | Push-ups. Overhead or shoulder press. Bicep and hammer curls. Tricep extensions and dips. Bent-over rows and lat pulldowns. Lateral and front raises. |
-| Core, cardio, and mobility | Front and side planks. Sit-ups and crunches. Jumping jacks. |
+   ```bash
+   npx expo start
+   ```
 
-Each live mode will define a supported camera view, required landmarks, rep or hold rules, and trainer-reviewed cues. Extra automatic counting and assignment reminders are stretch goals after the core workflow passes pilot testing.
+In the output, you'll find options to open the app in a
+
+- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
+- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
+- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
+- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+
+You can start developing by editing the files inside the **src/app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+
+## Get a fresh project
+
+When you're ready, run:
+
+```bash
+npm run reset-project
+```
+
+This command will move the starter code to the **example** directory and create a blank **src/app** directory where you can start developing.
+
+### Other setup steps
+
+- To set up ESLint for linting, run `npx expo lint`, or follow our guide on ["Using ESLint and Prettier"](https://docs.expo.dev/guides/using-eslint/)
+- If you'd like to set up unit testing, follow our guide on ["Unit Testing with Jest"](https://docs.expo.dev/develop/unit-testing/)
+- Learn more about the TypeScript setup in this template in our guide on ["Using TypeScript"](https://docs.expo.dev/guides/typescript/)
+
+## Learn more
+
+To learn more about developing your project with Expo, look at the following resources:
+
+- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
+- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+
+## Join the community
+
+Join our community of developers creating universal apps.
+
+- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
+- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
